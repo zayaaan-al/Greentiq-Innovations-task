@@ -1,33 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Company Sales Dashboard
+
+A modern, responsive sales dashboard built with Next.js 16, TypeScript, and Tailwind CSS. Features a clean UI with dark mode support and Material Design icons.
+
+## Features
+
+- **Responsive Design**: Works seamlessly on desktop and tablet devices
+- **Dark Mode Support**: Full dark theme support with Tailwind CSS
+- **Component-Based Architecture**: Modular, reusable React components
+- **Material Design Icons**: Integrated Material Icons for consistent UI
+- **TypeScript**: Type-safe development with full TypeScript support
+- **Tailwind CSS**: Utility-first CSS framework for rapid UI development
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── layout.tsx       # Root layout with global styles
+│   ├── page.tsx         # Main dashboard page
+│   └── globals.css      # Global styles and custom utilities
+└── components/
+    ├── Sidebar.tsx      # Left navigation sidebar
+    ├── Header.tsx       # Top header with search and actions
+    ├── CompanyCard.tsx  # Company information card
+    ├── SalesTable.tsx   # Sales data table with tabs
+    └── RightSidebar.tsx # Right sidebar with preview panel
+```
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) (or the port shown in terminal) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Key Components
 
-To learn more about Next.js, take a look at the following resources:
+### Sidebar
+Navigation sidebar with icon menu. The active "domain" icon indicates the current section.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Header
+Search bar, notifications, and user controls at the top of the page.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### CompanyCard
+Displays company information including address, contact details, and category. Features navigation tabs for different data types.
+
+### SalesTable
+Shows sales records with status indicators, dates, amounts, and stages. Includes action buttons for adding, deleting, filtering, and exporting data.
+
+### RightSidebar
+Preview panel showing details of the selected sale, including activities and stakeholders. Hidden on smaller screens (xl breakpoint).
+
+## Custom Tailwind Theme
+
+The project includes custom theme colors:
+- **Primary**: `#0f5e56` (Dark Teal)
+- **Secondary**: `#14b8a6` (Light Teal)
+- **Custom backgrounds and surfaces** for light and dark modes
+
+See `tailwind.config.js` for full theme configuration.
+
+## Technologies
+
+- [Next.js](https://nextjs.org/) - React framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
+- [Tailwind CSS](https://tailwindcss.com/) - Utility CSS
+- [Material Icons](https://fonts.google.com/icons) - Icon library
+- [Inter Font](https://fonts.google.com/specimen/Inter) - Typography
+
+## License
+
+Open source project.
 
 ## Deploy on Vercel
 
